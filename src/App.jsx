@@ -1,3 +1,4 @@
+import Quran from './Quran.jsx';
 import React, { useState } from 'react';
 import {
   Home, BookOpen, Heart, Compass, UserRound,
@@ -28,7 +29,10 @@ export default function App() {
         <button className="icon-button"><Bell size={21} /></button>
       </header>
 
-      <main className="content">
+      {activeTab === 'Al-Qur’an' ? (
+  <Quran />
+) : (
+  <main className="content">
         <section className="greeting">
           <p>Assalamu’alaikum 👋</p>
           <h1>Semoga harimu penuh berkah.</h1>
@@ -98,7 +102,8 @@ export default function App() {
           <p>“Maka sesungguhnya bersama kesulitan ada kemudahan.”</p>
           <span>QS. Al-Insyirah: 5</span>
         </section>
-      </main>
+        </main>
+)}
 
       <nav className="bottom-nav">
         {[
