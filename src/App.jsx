@@ -30,7 +30,9 @@ export default function App() {
       </header>
 
       {activeTab === 'Al-Qur’an' ? (
-  <Quran />
+  <h1 style={{ padding: 30, color: 'red' }}>
+    TES AL-QURAN BERHASIL!
+  </h1>
 ) : (
   <main className="content">
         <section className="greeting">
