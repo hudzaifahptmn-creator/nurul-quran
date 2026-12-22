@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #18352a;
+  background: #f7f9f6;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.app {
+  max-width: 600px;
+  min-height: 100vh;
+  margin: auto;
+  padding-bottom: 85px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: white;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #e4f3e9;
+  color: #138052;
+  font-size: 27px;
+}
+
+.brand h2 {
+  font-size: 17px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.brand p {
+  margin: 3px 0 0;
+  color: #87948b;
+  font-size: 10px;
+}
+
+.icon-button {
+  border: 0;
+  background: #f2f6f2;
+  color: #16845b;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.content {
+  padding: 20px;
+}
+
+.greeting {
+  margin-bottom: 22px;
+}
+
+.greeting p {
+  color: #16845b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.greeting h1 {
+  font-size: 23px;
+  line-height: 1.35;
+  margin: 8px 0;
+}
+
+.greeting span {
+  font-size: 12px;
+  color: #89968e;
+}
+
+.date-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  color: white;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #126b4b, #239b6a);
+}
+
+.date-label {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  opacity: .8;
+}
+
+.date-card h2 {
+  font-size: 18px;
+  margin: 9px 0;
+}
+
+.date-card p {
+  font-size: 11px;
+  margin: 0;
+  opacity: .85;
+}
+
+.prayer-card {
+  margin-top: 17px;
+  padding: 18px;
+  background: white;
+  border-radius: 17px;
+  border: 1px solid #edf1ed;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  color: #16845b;
+}
+
+.section-heading span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.prayer-card h2 {
+  font-size: 17px;
+  margin: 18px 0 5px;
+}
+
+.prayer-card p {
+  color: #89968e;
+  font-size: 12px;
+}
+
+.prayer-card button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 15px;
+  border: 0;
+  color: #16845b;
+  background: #eaf5ed;
+  padding: 10px 13px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0 13px;
+}
+
+.section-title h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.section-title span {
+  font-size: 11px;
+  color: #16845b;
+}
+
+.reading-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: white;
+  padding: 16px;
+  border-radius: 15px;
+  border: 1px solid #edf1ed;
+}
+
+.reading-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: #e7f4ea;
+  color: #16845b;
+  display: grid;
+  place-items: center;
+}
+
+.reading-info {
+  flex: 1;
+}
+
+.reading-info span,
+.reading-info p {
+  color: #89968e;
+  font-size: 10px;
+}
+
+.reading-info h3 {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.menu-item {
+  border: 1px solid #edf1ed;
+  background: white;
+  border-radius: 14px;
+  padding: 15px 5px;
+  color: #16845b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+}
+
+.menu-item span {
+  font-size: 10px;
+  color: #385447;
+}
+
+.verse-card {
+  margin-top: 23px;
+  padding: 19px;
+  background: #edf5ed;
+  border-radius: 17px;
+}
+
+.verse-card div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #16845b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.verse-card h2 {
+  text-align: center;
+  font-size: 26px;
+  line-height: 1.8;
+  margin: 18px 0;
+  font-family: serif;
+  color: #183b2c;
+}
+
+.verse-card p {
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.verse-card > span {
+  display: block;
+  text-align: center;
+  font-size: 10px;
+  color: #16845b;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-around;
+  padding: 11px 5px calc(11px + env(safe-area-inset-bottom));
+  background: white;
+  border-top: 1px solid #edf1ed;
+  z-index: 10;
+}
+
+.bottom-nav button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  border: 0;
+  background: transparent;
+  color: #9aa69e;
+  font-size: 9px;
+}
+
+.bottom-nav button.active {
+  color: #16845b;
+  font-weight: 800;
+}
+
+@media (min-width: 600px) {
+  .content {
+    padding: 25px;
+  }
+}
