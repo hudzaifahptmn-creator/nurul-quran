@@ -1,0 +1,12 @@
+{
+  "name": "Nurul Qur'an",
+  "short_name": "Nurul Qur'an",
+  "description": "Cahaya Al-Qur'an, Panduan Kehidupan.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f9f6",
+  "theme_color": "#16845b"
+}
